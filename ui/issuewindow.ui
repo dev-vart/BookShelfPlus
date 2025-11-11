@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>IssueWindow</class>
+ <widget class="QWidget" name="IssueWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Выдача книг</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QLabel" name="titleLabel">
+     <property name="styleSheet">
+      <string>font-size: 18px; font-weight: bold; color: #333;</string>
+     </property>
+     <property name="text">
+      <string>Выдача книг</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="issueGroupBox">
+     <property name="title">
+      <string>Выдача книги</string>
+     </property>
+     <layout class="QGridLayout" name="gridLayout">
+      <item row="0" column="0">
+       <widget class="QLabel" name="readerLabel">
+        <property name="text">
+         <string>Выберите читателя:</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QComboBox" name="readerComboBox"/>
+      </item>
+      <item row="1" column="0">
+       <widget class="QLabel" name="bookLabel">
+        <property name="text">
+         <string>Выберите книгу:</string>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="1">
+       <widget class="QComboBox" name="bookComboBox"/>
+      </item>
+      <item row="2" column="0">
+       <widget class="QLabel" name="issueDateLabel">
+        <property name="text">
+         <string>Дата выдачи:</string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="1">
+       <widget class="QDateEdit" name="issueDateEdit">
+        <property name="calendarPopup">
+         <bool>true</bool>
+        </property>
+        <property name="date">
+         <date>
+          <year>2024</year>
+          <month>1</month>
+          <day>1</day>
+         </date>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="0" colspan="2">
+       <layout class="QHBoxLayout" name="issueButtonLayout">
+        <item>
+         <widget class="QPushButton" name="issueBookButton">
+          <property name="text">
+           <string>Выдать книгу</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="returnBookButton">
+          <property name="text">
+           <string>Вернуть выбранную книгу</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="tableGroupBox">
+     <property name="title">
+      <string>История выдачи/возврата книг</string>
+     </property>
+     <layout class="QGridLayout" name="gridLayout_2">
+      <item row="0" column="0">
+       <widget class="QTableView" name="issuesTableView"/>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="bottomButtonLayout">
+     <item>
+      <spacer name="horizontalSpacer">
+       <property name="orientation">
+        <enum>Qt::Orientation::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="returnButton">
+       <property name="text">
+        <string>Вернуться в главное меню</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <tabstops>
+  <tabstop>readerComboBox</tabstop>
+  <tabstop>bookComboBox</tabstop>
+  <tabstop>issueDateEdit</tabstop>
+  <tabstop>issueBookButton</tabstop>
+  <tabstop>returnBookButton</tabstop>
+  <tabstop>issuesTableView</tabstop>
+  <tabstop>returnButton</tabstop>
+ </tabstops>
+ <resources/>
+ <connections/>
+</ui>
